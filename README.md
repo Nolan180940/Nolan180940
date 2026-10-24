@@ -9,7 +9,7 @@
 
 ### Data Science · AI · Quantitative Finance
 
-**数据科学 × AI × 量化金融** — 用数据与算法连接技术与真实世界
+**数据科学 × AI × 量化金融 × 逆向工程** — 用数据与算法连接技术与真实世界
 
 [![个人主页](https://img.shields.io/badge/个人主页-nolan180940.github.io-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://nolan180940.github.io/)
 
@@ -19,7 +19,7 @@
 
 ## 👨‍💻 关于我
 
-- 🧭 AI 应用开发 · 量化金融研究 · 全栈工具链 · 开源探索
+- 🧭 AI 应用开发 · 量化金融研究 · 全栈工具链 · 开源探索 · 逆向工程
 
 ---
 
